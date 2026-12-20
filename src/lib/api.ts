@@ -1,4 +1,6 @@
-export const API_BASE_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3333'
+// A API mudou para api.controledois.com.br; se o build ainda vier com o endereço antigo
+// (variável do painel do Cloudflare), usa o novo mesmo assim.
+export const API_BASE_URL = (import.meta.env.VITE_API_URL ?? 'http://localhost:3333').replace('api.grupoamsfacilita.com.br', 'api.controledois.com.br')
 
 // Identifica esta aba nas requisições: o servidor repassa o id no aviso em
 // tempo real, e a própria aba ignora o aviso das mudanças que ela mesma fez.
